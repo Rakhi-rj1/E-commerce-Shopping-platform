@@ -1,0 +1,33 @@
+#content{
+    
+    height: 100px;
+    width: 400px;
+    padding-top: 150px;
+    margin-left: 100px;
+}
+#p1{
+    
+    font-weight: bold;
+    font-size: 40px;
+    color:rgb(4, 4, 69);
+}
+#p2{
+    
+    font-weight: bold;
+    font-size: 40px;
+    color:aliceblue;
+}
+#lorem{
+    height: 100px;
+    width: 700px;
+    margin-left: 100px;
+}
+#m{
+    height:50%;
+    width:35%;   
+    float:right; 
+    padding: 0px 15px;
+    overflow: auto;
+   /* max-height: 12%;*/
+
+}
